@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Consulting Köln GmbH",
+    "website": "https://consulting-koeln.de",
+    "phone": "+49221234567",
+    "source": "static-database",
+    "industry": "Beratung",
+    "location": "Köln",
+    "scoutedAt": "2026-05-06T18:00:13.836Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Steuerberater Klein",
+    "website": null,
+    "phone": "+49229876543",
+    "source": "static-database",
+    "industry": "Beratung",
+    "location": "Köln",
+    "scoutedAt": "2026-05-06T18:00:13.836Z",
+    "hasWebsite": false
+  }
+]
