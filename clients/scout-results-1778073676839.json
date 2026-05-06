@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Salon Elegance",
+    "website": "https://salon-elegance-berlin.de",
+    "phone": "+49306789012",
+    "source": "static-database",
+    "industry": "Beauty",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:21:16.838Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Nail Art Studio",
+    "website": null,
+    "phone": "+49307890123",
+    "source": "static-database",
+    "industry": "Beauty",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:21:16.839Z",
+    "hasWebsite": false
+  }
+]

@@ -66,7 +66,7 @@ class ScoutBot {
           { name: 'Sanitär Weber', website: 'https://sanitaer-weber.de', phone: '+49305678901' }
         ],
         'Beauty': [
-          { name: 'Salon Elegance', website: 'https://salon-elegance-berlin.de', phone: '+49306789012' },
+          { name: 'Salon Elegance', website: 'https://www.salon-elegance-berlin.de', phone: '+49306789012' },
           { name: 'Nail Art Studio', website: null, phone: '+49307890123' }
         ]
       },

@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://bistro-central-berlin.de",
+    "companyName": "Bistro Central Berlin",
+    "timestamp": "2026-05-06T13:23:06.000Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://masaniello-berlin.de",
+    "companyName": "Masaniello Ristorante",
+    "timestamp": "2026-05-06T13:23:12.417Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://praxis-hoffmann.de",
+    "companyName": "Praxis Dr. Hoffmann",
+    "timestamp": "2026-05-06T13:23:33.977Z",
+    "lighthouse": {
+      "performance": 56,
+      "accessibility": 85,
+      "bestPractices": 89,
+      "seo": 75
+    },
+    "overallScore": 76,
+    "metrics": {
+      "lcp": 10.306571,
+      "cls": 0,
+      "tbt": 45,
+      "fcp": 9.236571,
+      "si": 9.236571
+    },
+    "issues": [
+      "Zu viele render-blocking Ressourcen",
+      "Keine Meta-Beschreibung"
+    ],
+    "screenshotPath": "/root/hermes-webdesign-business/clients/screenshots/audit-praxis_dr__hoffmann-1778073813023.png",
+    "hasHttps": true,
+    "isMobileFriendly": true,
+    "loadTime": 10.306571
+  }
+]

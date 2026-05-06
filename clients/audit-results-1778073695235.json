@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://salon-elegance-berlin.de",
+    "companyName": "Salon Elegance",
+    "timestamp": "2026-05-06T13:21:35.233Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  }
+]

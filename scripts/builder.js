@@ -51,13 +51,13 @@ module.exports = {
         body: ['${typography.fonts.body}', 'serif'],
       },
       fontSize: {
-        'display': ['${typography.scale['5xl']}px', { lineHeight: '${typography.lineHeights.tight}', letterSpacing: '${typography.letterSpacing.tighter}' }],
-        'headline': ['${typography.scale['4xl']}px', { lineHeight: '${typography.lineHeights.tight}', letterSpacing: '${typography.letterSpacing.tight}' }],
-        'title': ['${typography.scale['3xl']}px', { lineHeight: '${typography.lineHeights.snug}' }],
-        'subtitle': ['${typography.scale['2xl']}px', { lineHeight: '${typography.lineHeights.normal}' }],
-        'lead': ['${typography.scale.xl}px', { lineHeight: '${typography.lineHeights.relaxed}' }],
-        'body': ['${typography.scale.base}px', { lineHeight: '${typography.lineHeights.normal}' }],
-        'small': ['${typography.scale.sm}px', { lineHeight: '${typography.lineHeights.normal}' }],
+        'display': ['${typography.scale['5xl']}px', { lineHeight: '${typography.scale.lineHeights?.tight || 1.1}', letterSpacing: '${typography.scale.letterSpacing?.tighter || '-0.05em'}' }],
+        'headline': ['${typography.scale['4xl']}px', { lineHeight: '${typography.scale.lineHeights?.tight || 1.1}', letterSpacing: '${typography.scale.letterSpacing?.tight || '-0.025em'}' }],
+        'title': ['${typography.scale['3xl']}px', { lineHeight: '${typography.scale.lineHeights?.snug || 1.25}' }],
+        'subtitle': ['${typography.scale['2xl']}px', { lineHeight: '${typography.scale.lineHeights?.normal || 1.5}' }],
+        'lead': ['${typography.scale.xl}px', { lineHeight: '${typography.scale.lineHeights?.relaxed || 1.625}' }],
+        'body': ['${typography.scale.base}px', { lineHeight: '${typography.scale.lineHeights?.normal || 1.5}' }],
+        'small': ['${typography.scale.sm}px', { lineHeight: '${typography.scale.lineHeights?.normal || 1.5}' }],
       },
       transitionTimingFunction: {
         'smooth': '${animation.easing.smooth}',
@@ -91,16 +91,16 @@ module.exports = {
   ${hslToVar('text-muted', colors.textMuted)}
   
   /* Typography Scale */
-  --text-xs: ${typography.scale.xs}px;
-  --text-sm: ${typography.scale.sm}px;
-  --text-base: ${typography.scale.base}px;
-  --text-md: ${typography.scale.md}px;
-  --text-lg: ${typography.scale.lg}px;
-  --text-xl: ${typography.scale.xl}px;
-  --text-2xl: ${typography.scale['2xl']}px;
-  --text-3xl: ${typography.scale['3xl']}px;
-  --text-4xl: ${typography.scale['4xl']}px;
-  --text-5xl: ${typography.scale['5xl']}px;
+  --text-xs: ${typography.scale.xs || 12}px;
+  --text-sm: ${typography.scale.sm || 14}px;
+  --text-base: ${typography.scale.base || 16}px;
+  --text-md: ${typography.scale.md || 18}px;
+  --text-lg: ${typography.scale.lg || 20}px;
+  --text-xl: ${typography.scale.xl || 24}px;
+  --text-2xl: ${typography.scale['2xl'] || 30}px;
+  --text-3xl: ${typography.scale['3xl'] || 36}px;
+  --text-4xl: ${typography.scale['4xl'] || 48}px;
+  --text-5xl: ${typography.scale['5xl'] || 60}px;
   
   /* Spacing */
   --space-1: 0.25rem;
@@ -545,11 +545,11 @@ export default function Gallery() {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {images.map((src, index) => (
-            <div key={index} className="relative aspect-[4/3] rounded-2xl overflow-hidden group">
+          {images.map((src, idx) => (
+            <div key={idx} className="relative aspect-[4/3] rounded-2xl overflow-hidden group">
               <Image
                 src={src}
-                alt="Arbeit ${index + 1}"
+                alt={'Arbeit ' + (idx + 1)}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-slow ease-smooth"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

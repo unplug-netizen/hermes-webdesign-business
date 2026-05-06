@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Bistro Central Berlin",
+    "website": "https://bistro-central-berlin.de",
+    "phone": "+49301234567",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:22:37.392Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Curry 36 Premium",
+    "website": null,
+    "phone": "+49309876543",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:22:37.393Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Masaniello Ristorante",
+    "website": "https://masaniello-berlin.de",
+    "phone": "+49302345678",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:22:37.393Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Praxis Dr. Hoffmann",
+    "website": "https://praxis-hoffmann.de",
+    "phone": "+49894567890",
+    "source": "static-database",
+    "industry": "Gesundheit",
+    "location": "München",
+    "scoutedAt": "2026-05-06T13:22:37.393Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Physio München",
+    "website": null,
+    "phone": "+49895678901",
+    "source": "static-database",
+    "industry": "Gesundheit",
+    "location": "München",
+    "scoutedAt": "2026-05-06T13:22:37.393Z",
+    "hasWebsite": false
+  }
+]
