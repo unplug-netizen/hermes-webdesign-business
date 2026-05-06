@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Praxis Dr. Hoffmann",
+    "website": "https://praxis-hoffmann.de",
+    "phone": "+49894567890",
+    "source": "static-database",
+    "industry": "Gesundheit",
+    "location": "München",
+    "scoutedAt": "2026-05-06T13:06:00.892Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Physio München",
+    "website": null,
+    "phone": "+49895678901",
+    "source": "static-database",
+    "industry": "Gesundheit",
+    "location": "München",
+    "scoutedAt": "2026-05-06T13:06:00.893Z",
+    "hasWebsite": false
+  }
+]

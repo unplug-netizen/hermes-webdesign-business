@@ -1,0 +1,103 @@
+API_KEYS:
+  REPLICATE_API_TOKEN: "your-replicate-token"
+  STABILITY_API_KEY: "your-stability-key"
+  VERCEL_TOKEN: "your-vercel-token"
+  CLOUDFLARE_API_TOKEN: "your-cloudflare-token"
+  CLOUDFLARE_ZONE_ID: "your-zone-id"
+  RESEND_API_KEY: "your-resend-key"
+  STRIPE_SECRET_KEY: "your-stripe-secret"
+  STRIPE_WEBHOOK_SECRET: "your-webhook-secret"
+  SANITY_PROJECT_ID: "your-sanity-project"
+  SANITY_DATASET: "production"
+  SANITY_TOKEN: "your-sanity-token"
+  SUPABASE_URL: "your-supabase-url"
+  SUPABASE_KEY: "your-supabase-key"
+  OPENAI_API_KEY: "your-openai-key"
+
+SCOUTING:
+  regions:
+    - "Berlin"
+    - "München"
+    - "Hamburg"
+    - "Köln"
+    - "Frankfurt"
+  industries:
+    - "Gastronomie"
+    - "Handwerk"
+    - "Gesundheit"
+    - "Rechtsanwälte"
+    - "Immobilien"
+    - "Fitness"
+    - "Beauty"
+    - "Beratung"
+  max_results_per_run: 10
+  audit_threshold: 60
+
+DESIGN:
+  color_harmonies:
+    - "analogous"
+    - "complementary"
+    - "triadic"
+    - "split-complementary"
+    - "tetradic"
+  layout_philosophies:
+    - "asymmetric-grid"
+    - "broken-grid"
+    - "bento-grid"
+    - "horizontal-scroll"
+    - "immersive-storytelling"
+    - "kinetic-typography"
+    - "split-screen"
+    - "parallax-depth"
+  font_pairs:
+    - ["Inter", "Playfair Display"]
+    - ["Space Grotesk", "Cormorant Garamond"]
+    - ["DM Sans", "DM Serif Display"]
+    - ["Satoshi", "Zodiak"]
+    - ["Clash Display", "Plus Jakarta Sans"]
+
+PITCH:
+  packages:
+    basic:
+      price: 999
+      name: "Starter"
+      features:
+        - "5 Seiten"
+        - "Mobile-Optimierung"
+        - "SEO-Basis"
+        - "Kontaktformular"
+    business:
+      price: 2499
+      name: "Business"
+      features:
+        - "10+ Seiten"
+        - "CMS-Integration"
+        - "Blog"
+        - "Analytics"
+        - "Premium-Design"
+    premium:
+      price: 4999
+      name: "Premium"
+      features:
+        - "Unbegrenzte Seiten"
+        - "3D-Elemente"
+        - "Custom Animationen"
+        - "A/B-Testing"
+        - "Priority Support"
+  hosting:
+    basic: 49
+    business: 99
+    premium: 149
+
+QUALITY:
+  lighthouse_min_score: 95
+  max_lcp: 2.5
+  max_cls: 0.1
+  max_inp: 200
+  uniqueness_threshold: 30
+  min_resolution: [1920, 1080]
+
+LOOP:
+  sleep_minutes: 360
+  companies_per_scout: 10
+  top_candidates: 3

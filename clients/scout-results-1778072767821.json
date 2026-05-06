@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Salon Elegance",
+    "website": "https://salon-elegance-berlin.de",
+    "phone": "+49306789012",
+    "source": "static-database",
+    "industry": "Beauty",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:06:07.820Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Nail Art Studio",
+    "website": null,
+    "phone": "+49307890123",
+    "source": "static-database",
+    "industry": "Beauty",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-06T13:06:07.820Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Consulting Köln GmbH",
+    "website": "https://consulting-koeln.de",
+    "phone": "+49221234567",
+    "source": "static-database",
+    "industry": "Beratung",
+    "location": "Köln",
+    "scoutedAt": "2026-05-06T13:06:07.821Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Steuerberater Klein",
+    "website": null,
+    "phone": "+49229876543",
+    "source": "static-database",
+    "industry": "Beratung",
+    "location": "Köln",
+    "scoutedAt": "2026-05-06T13:06:07.821Z",
+    "hasWebsite": false
+  }
+]
