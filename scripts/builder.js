@@ -716,7 +716,9 @@ export default function Footer() {
   generateNavigation() {
     const { company } = this.dna;
     
-    return `import React, { useState, useEffect } from 'react';
+    return `'use client';
+
+import React, { useState, useEffect } from 'react';
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -809,14 +811,14 @@ export default function Navigation() {
   generatePage() {
     const components = this.generateComponents();
     
-    return `import Navigation from './components/Navigation';
-import Hero from './components/Hero';
-import About from './components/About';
-import Services from './components/Services';
-import Gallery from './components/Gallery';
-import Testimonials from './components/Testimonials';
-import CTA from './components/CTA';
-import Footer from './components/Footer';
+    return `import Navigation from '../components/Navigation';
+import Hero from '../components/Hero';
+import About from '../components/About';
+import Services from '../components/Services';
+import Gallery from '../components/Gallery';
+import Testimonials from '../components/Testimonials';
+import CTA from '../components/CTA';
+import Footer from '../components/Footer';
 
 export default function Home() {
   return (
@@ -883,7 +885,9 @@ export default function Home() {
   },
 }`);
     fs.writeFileSync(path.join(this.projectDir, 'src/app/globals.css'), this.generateGlobalCSS());
-    fs.writeFileSync(path.join(this.projectDir, 'src/app/layout.js'), `export const metadata = {
+    fs.writeFileSync(path.join(this.projectDir, 'src/app/layout.js'), `import './globals.css';
+
+export const metadata = {
   title: '${this.dna.company.name} — ${this.dna.company.industry} in ${this.dna.company.location}',
   description: 'Professionelle ${this.dna.company.industry.toLowerCase()}-Leistungen in ${this.dna.company.location}. Kontaktieren Sie uns für eine unverbindliche Beratung.',
 };

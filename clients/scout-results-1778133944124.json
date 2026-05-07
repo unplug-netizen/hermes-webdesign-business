@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Brauhaus Früh",
+    "website": "https://brauhaus-frueh.de",
+    "phone": "+49222345678",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Köln",
+    "scoutedAt": "2026-05-07T06:05:44.124Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Café Reichard",
+    "website": null,
+    "phone": "+49223456789",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Köln",
+    "scoutedAt": "2026-05-07T06:05:44.124Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Wirtshaus Ayingers",
+    "website": "https://ayingers.de",
+    "phone": "+49891234567",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "München",
+    "scoutedAt": "2026-05-07T06:05:44.124Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Café Frisch",
+    "website": null,
+    "phone": "+49899876543",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "München",
+    "scoutedAt": "2026-05-07T06:05:44.124Z",
+    "hasWebsite": false
+  }
+]

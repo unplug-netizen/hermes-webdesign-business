@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Schreinerei Müller GmbH",
+    "website": "https://schreinerei-mueller-berlin.de",
+    "phone": "+49303456789",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:06:35.520Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Elektro Schmidt",
+    "website": null,
+    "phone": "+49304567890",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:06:35.521Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Sanitär Weber",
+    "website": "https://sanitaer-weber.de",
+    "phone": "+49305678901",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:06:35.521Z",
+    "hasWebsite": true
+  }
+]

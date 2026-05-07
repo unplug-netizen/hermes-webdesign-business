@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://fitfirst-hamburg.de",
+    "companyName": "FitFirst Hamburg",
+    "timestamp": "2026-05-07T06:02:22.823Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://schreinerei-mueller-berlin.de",
+    "companyName": "Schreinerei Müller GmbH",
+    "timestamp": "2026-05-07T06:02:29.218Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://sanitaer-weber.de",
+    "companyName": "Sanitär Weber",
+    "timestamp": "2026-05-07T06:02:34.586Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  }
+]

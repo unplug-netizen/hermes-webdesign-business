@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://brauhaus-frueh.de",
+    "companyName": "Brauhaus Früh",
+    "timestamp": "2026-05-07T06:05:50.463Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://ayingers.de",
+    "companyName": "Wirtshaus Ayingers",
+    "timestamp": "2026-05-07T06:06:07.095Z",
+    "lighthouse": {
+      "performance": 66,
+      "accessibility": 74,
+      "bestPractices": 100,
+      "seo": 91
+    },
+    "overallScore": 83,
+    "metrics": {
+      "lcp": 6.349959999999999,
+      "cls": 0.000454,
+      "tbt": 307.99999999999955,
+      "fcp": 2.9316585,
+      "si": 2.9316585
+    },
+    "issues": [
+      "Keine Meta-Beschreibung"
+    ],
+    "screenshotPath": "/root/hermes-webdesign-business/clients/screenshots/audit-wirtshaus_ayingers-1778133965398.png",
+    "hasHttps": true,
+    "isMobileFriendly": true,
+    "loadTime": 6.349959999999999
+  }
+]

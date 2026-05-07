@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Hanseatic Properties",
+    "website": "https://hanseatic-properties.de",
+    "phone": "+49401234567",
+    "source": "static-database",
+    "industry": "Immobilien",
+    "location": "Hamburg",
+    "scoutedAt": "2026-05-07T06:01:12.411Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Makler Schmidt",
+    "website": null,
+    "phone": "+49409876543",
+    "source": "static-database",
+    "industry": "Immobilien",
+    "location": "Hamburg",
+    "scoutedAt": "2026-05-07T06:01:12.411Z",
+    "hasWebsite": false
+  }
+]

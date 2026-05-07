@@ -167,7 +167,7 @@ class ScoutBot {
       console.log('\n🔍 Nutze statische Datenbank...');
       
       const combinations = [];
-      for (let i = 0; i < 3; i++) {
+      for (let i = 0; i < 6; i++) {
         const region = REGIONS[Math.floor(Math.random() * REGIONS.length)];
         const industry = INDUSTRIES[Math.floor(Math.random() * INDUSTRIES.length)];
         combinations.push({ region, industry });

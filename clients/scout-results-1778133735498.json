@@ -1,0 +1,52 @@
+[
+  {
+    "name": "FitFirst Hamburg",
+    "website": "https://fitfirst-hamburg.de",
+    "phone": "+49404567890",
+    "source": "static-database",
+    "industry": "Fitness",
+    "location": "Hamburg",
+    "scoutedAt": "2026-05-07T06:02:15.497Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Yoga Studio Alster",
+    "website": null,
+    "phone": "+49405678901",
+    "source": "static-database",
+    "industry": "Fitness",
+    "location": "Hamburg",
+    "scoutedAt": "2026-05-07T06:02:15.498Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Schreinerei Müller GmbH",
+    "website": "https://schreinerei-mueller-berlin.de",
+    "phone": "+49303456789",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:02:15.498Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Elektro Schmidt",
+    "website": null,
+    "phone": "+49304567890",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:02:15.498Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Sanitär Weber",
+    "website": "https://sanitaer-weber.de",
+    "phone": "+49305678901",
+    "source": "static-database",
+    "industry": "Handwerk",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T06:02:15.498Z",
+    "hasWebsite": true
+  }
+]
