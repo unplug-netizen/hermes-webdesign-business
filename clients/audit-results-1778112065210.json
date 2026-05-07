@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://brauhaus-frueh.de",
+    "companyName": "Brauhaus Früh",
+    "timestamp": "2026-05-07T00:00:51.499Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://bistro-central-berlin.de",
+    "companyName": "Bistro Central Berlin",
+    "timestamp": "2026-05-07T00:00:58.454Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  },
+  {
+    "url": "https://masaniello-berlin.de",
+    "companyName": "Masaniello Ristorante",
+    "timestamp": "2026-05-07T00:01:05.209Z",
+    "lighthouse": {
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0
+    },
+    "overallScore": 0,
+    "metrics": {
+      "lcp": null,
+      "fcp": null,
+      "si": null
+    },
+    "issues": [
+      "Kein HTTPS",
+      "Kein Viewport Meta-Tag",
+      "Keine Meta-Beschreibung",
+      "Kein Dokument-Titel"
+    ],
+    "screenshotPath": null,
+    "hasHttps": false,
+    "isMobileFriendly": false,
+    "loadTime": null
+  }
+]

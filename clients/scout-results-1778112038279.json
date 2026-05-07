@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Brauhaus Früh",
+    "website": "https://brauhaus-frueh.de",
+    "phone": "+49222345678",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Köln",
+    "scoutedAt": "2026-05-07T00:00:38.275Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Café Reichard",
+    "website": null,
+    "phone": "+49223456789",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Köln",
+    "scoutedAt": "2026-05-07T00:00:38.278Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Bistro Central Berlin",
+    "website": "https://bistro-central-berlin.de",
+    "phone": "+49301234567",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T00:00:38.278Z",
+    "hasWebsite": true
+  },
+  {
+    "name": "Curry 36 Premium",
+    "website": null,
+    "phone": "+49309876543",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T00:00:38.278Z",
+    "hasWebsite": false
+  },
+  {
+    "name": "Masaniello Ristorante",
+    "website": "https://masaniello-berlin.de",
+    "phone": "+49302345678",
+    "source": "static-database",
+    "industry": "Gastronomie",
+    "location": "Berlin",
+    "scoutedAt": "2026-05-07T00:00:38.278Z",
+    "hasWebsite": true
+  }
+]
